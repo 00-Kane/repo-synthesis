@@ -40,6 +40,8 @@ The skill looks for shared principles, alternatives, complementary pieces, confl
 
 To try the method on itself, ask your agent to compare this skill with the five sources below. Save the original instruction, change one decision rule, then run both versions on the same task. Check whether a different decision actually improves the result.
 
+**Future work** · [Recursive skill improvement](docs/self-improvement.md) would collect ideas, compare versions blindly and adopt changes only after checking for regressions. This loop is outside the current MVP.
+
 ## Design influences
 
 | Source | Idea explored |
